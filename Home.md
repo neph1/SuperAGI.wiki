@@ -8,6 +8,8 @@ To run this with KoboldCpp back end:
 
 3. In config.yaml, set CUSTOM_ENDPOINT to "/api/v1/generate?" (no streaming supported, yet)
 
+4. In config.yaml, set OPENAI_API_BASE to "http://0.0.0.0:5001" (or whichever port you're running kobolcpp on)
+
 4. Launch KoboldCpp backen as usual.
 
 5. Launch SuperAGI.
